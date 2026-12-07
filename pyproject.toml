@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "CNN-TestBench"
+version = "0.1.0"
+description = "Banco de pruebas controlado en CIFAR-10 y Fashion-MNIST para diagnosticar patologías de gradiente y geometría de optimización en CNNs profundas (20–50 capas). Ablaciones sistemáticas de conexiones residuales, activaciones (ReLU, LeakyReLU, GELU, SiLU), normalización (BatchNorm, LayerNorm, ninguna), optimizadores y schedules, con métricas por capa."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Dara Gama", email = "darae.gs@gmail.com" }
+]
+keywords = ["ml", "pytorch", "shiny", "cnn", "deep learning", "diagnosis", "optimization", "gradient pathology"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+# Dependencias principales
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "matplotlib>=3.8",
+    "shiny>=0.8",
+    "shinywidgets[plotly]>=0.3",
+    "plotly>=5.20",
+]
+
+# Dependencias opcionales (extras)
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+    "black>=24.0",
+    "ipykernel>=6.29",
+]
+docs = [
+    "sphinx>=7.0",
+]
+all = [
+    "mi-proyecto[dev,docs]",
+]
+
+# Scripts / entry points
+[project.scripts]
+mi-proyecto = "mi_proyecto.cli:main"
+
+# Configuración de herramientas
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true

@@ -1,0 +1,27 @@
+# Ignore macOS Finder metadata
+.DS_Store
+Icon[^.]*
+
+.venv/
+.env
+
+
+
+*/data/*
+
+
+!shared/data/jsons*
+data/model_results/
+/results/
+src/
+output/
+reporte/*.tex
+reporte/svg*
+reporte/figures/
+
+# Archivos generados por Python
+__pycache__/
+*.egg-info/
+*.py[cod]
+build/
+dist/

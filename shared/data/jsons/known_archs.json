@@ -1,0 +1,239 @@
+{
+  "known_archs": {
+    "AS_full_trad_+relu": {
+      "id": "7c08f3772c",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,R,N' '2,T,R,N' '2,T,R,N' '2,T,R,N' '2,T,R,N' '2,T,R,N' '2,T,R,N' '2,T,R,N' '2,T,R,N' '2,T,R,N' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 7c08f3772c --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_resid_+relu": {
+      "id": "18b2f58436",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,R,N' '2,R,R,N' '2,R,R,N' '2,R,R,N' '2,R,R,N' '2,R,R,N' '2,R,R,N' '2,R,R,N' '2,R,R,N' '2,R,R,N' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 18b2f58436 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_trad_+leaky_relu": {
+      "id": "7b68a7667b",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,L,N' '2,T,L,N' '2,T,L,N' '2,T,L,N' '2,T,L,N' '2,T,L,N' '2,T,L,N' '2,T,L,N' '2,T,L,N' '2,T,L,N' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 7b68a7667b --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_trad_+gelu": {
+      "id": "0bf2bab387",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,G,N' '2,T,G,N' '2,T,G,N' '2,T,G,N' '2,T,G,N' '2,T,G,N' '2,T,G,N' '2,T,G,N' '2,T,G,N' '2,T,G,N' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 0bf2bab387 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_trad_+silu": {
+      "id": "92a18be2f4",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,S,N' '2,T,S,N' '2,T,S,N' '2,T,S,N' '2,T,S,N' '2,T,S,N' '2,T,S,N' '2,T,S,N' '2,T,S,N' '2,T,S,N' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 92a18be2f4 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_resid_+leaky_relu": {
+      "id": "aeb52b7498",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,L,N' '2,R,L,N' '2,R,L,N' '2,R,L,N' '2,R,L,N' '2,R,L,N' '2,R,L,N' '2,R,L,N' '2,R,L,N' '2,R,L,N' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch aeb52b7498 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_resid_+gelu": {
+      "id": "2f608de197",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,G,N' '2,R,G,N' '2,R,G,N' '2,R,G,N' '2,R,G,N' '2,R,G,N' '2,R,G,N' '2,R,G,N' '2,R,G,N' '2,R,G,N' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 2f608de197 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_resid_+silu": {
+      "id": "b8d8bbbefb",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,S,N' '2,R,S,N' '2,R,S,N' '2,R,S,N' '2,R,S,N' '2,R,S,N' '2,R,S,N' '2,R,S,N' '2,R,S,N' '2,R,S,N' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch b8d8bbbefb --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_resid_batch+silu": {
+      "id": "a95f267fda",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,S,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch a95f267fda --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_resid_batch+leaky": {
+      "id": "834a4f2b23",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 834a4f2b23 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_resid_layer+leaky": {
+      "id": "942d4afce4",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,L,L' '2,R,L,L' '2,R,L,L' '2,R,L,L' '2,R,L,L' '2,R,L,L' '2,R,L,L' '2,R,L,L' '2,R,L,L' '2,R,L,L' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 942d4afce4 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_resid_layer+silu": {
+      "id": "2217acc806",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,S,L' '2,R,S,L' '2,R,S,L' '2,R,S,L' '2,R,S,L' '2,R,S,L' '2,R,S,L' '2,R,S,L' '2,R,S,L' '2,R,S,L' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 2217acc806 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_trad_batch+silu": {
+      "id": "3e827abac6",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,S,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 3e827abac6 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_trad_batch+leaky": {
+      "id": "3f16f6cea2",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 3f16f6cea2 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_trad_layer+leaky": {
+      "id": "93fa356266",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,L,L' '2,T,L,L' '2,T,L,L' '2,T,L,L' '2,T,L,L' '2,T,L,L' '2,T,L,L' '2,T,L,L' '2,T,L,L' '2,T,L,L' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 93fa356266 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AS_full_trad_layer+silu": {
+      "id": "7967e236f5",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,S,L' '2,T,S,L' '2,T,S,L' '2,T,S,L' '2,T,S,L' '2,T,S,L' '2,T,S,L' '2,T,S,L' '2,T,S,L' '2,T,S,L' --block_channels 32 --optimizer Adam --scheduler 'step'",
+        "train": "train --arch 7967e236f5 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AWC_full_trad_batch+leaky": {
+      "id": "1031924cb0",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch 1031924cb0 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AWC_full_resid_batch+leaky": {
+      "id": "83921974c0",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch 83921974c0 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AWC_alternate_batch+leaky": {
+      "id": "d1a30a6404",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,L,B' '2,T,L,B' '2,R,L,B' '2,T,L,B' '2,R,L,B' '2,T,L,B' '2,R,L,B' '2,T,L,B' '2,R,L,B' '2,T,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch d1a30a6404 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AWC_sandwich_batch+leaky": {
+      "id": "386740aa9d",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,T,L,B' '2,T,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch 386740aa9d --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AWC_full_trad_batch+sandwich": {
+      "id": "a7dad1d7be",
+      "used_in": "battle2",
+      "commands": {
+        "register": "register --blocks '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,R,B' '2,T,R,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' '2,T,S,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch a7dad1d7be --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AWC_full_trad_batch+alternate": {
+      "id": "2f6c08aebb",
+      "used_in": "battle2",
+      "commands": {
+        "register": "register --blocks '2,T,R,B' '2,T,L,B' '2,T,G,B' '2,T,S,B' '2,T,R,B' '2,T,L,B' '2,T,G,B' '2,T,S,B' '2,T,R,B' '2,T,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch 2f6c08aebb --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AWC_full_resid_batch+sandwich": {
+      "id": "201b6cc3ca",
+      "used_in": "battle2",
+      "commands": {
+        "register": "register --blocks '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,R,B' '2,R,R,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' '2,R,S,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch 201b6cc3ca --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "AWC_full_resid_batch+alternate": {
+      "id": "baca3caa80",
+      "used_in": "battle2",
+      "commands": {
+        "register": "register --blocks '2,R,R,B' '2,R,L,B' '2,R,G,B' '2,R,S,B' '2,R,R,B' '2,R,L,B' '2,R,G,B' '2,R,S,B' '2,R,R,B' '2,R,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": [
+          "train --arch baca3caa80 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026",
+          "train --arch baca3caa80 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026 --dataset cifar10"
+        ]
+      }
+    },
+    "5AWC_full_resid_batch+leaky": {
+      "id": "fb1d8db323",
+      "used_in": "battle3",
+      "commands": {
+        "register": "register --blocks '5,R,L,B' '5,R,L,B' '5,R,L,B' '5,R,L,B' '5,R,L,B' '5,R,L,B' '5,R,L,B' '5,R,L,B' '5,R,L,B' '5,R,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch fb1d8db323 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "5AWC_full_resid_batch+alternate": {
+      "id": "2b703939e3",
+      "used_in": "battle3",
+      "commands": {
+        "register": "register --blocks '5,R,R,B' '5,R,L,B' '5,R,G,B' '5,R,S,B' '5,R,R,B' '5,R,L,B' '5,R,G,B' '5,R,S,B' '5,R,R,B' '5,R,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch 2b703939e3 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "5AWC_full_trad_batch+alternate": {
+      "id": "d711116462",
+      "used_in": "battle3",
+      "commands": {
+        "register": "register --blocks '5,T,R,B' '5,T,L,B' '5,T,G,B' '5,T,S,B' '5,T,R,B' '5,T,L,B' '5,T,G,B' '5,T,S,B' '5,T,R,B' '5,T,L,B' --block_channels 32 --optimizer Adam --scheduler 'warmup+cosine'",
+        "train": "train --arch d711116462 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "SWC_full_trad_batch+leaky": {
+      "id": "ad3ec05fee",
+      "used_in": "battle1-round5",
+      "commands": {
+        "register": "register --blocks '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' --block_channels 32 --optimizer sgd --scheduler 'warmup+cosine'",
+        "train": "train --arch ad3ec05fee --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    },
+    "SWC_full_resid_batch+leaky": {
+      "id": "a4e08362f6",
+      "used_in": "battle1",
+      "commands": {
+        "register": "register --blocks '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' --block_channels 32 --optimizer sgd --scheduler 'warmup+cosine'",
+        "train": "train --arch a4e08362f6 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+      }
+    }
+  }
+}

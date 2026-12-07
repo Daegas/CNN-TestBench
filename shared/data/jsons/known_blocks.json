@@ -1,0 +1,46 @@
+{
+  "block_arrangements": {
+    "full_trad_relu": {
+      "blocks_arrangement": [
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,T,R,N"
+      ]
+    },
+    "full_resid_relu": {
+      "blocks_arrangement": [
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,R,R,N"
+      ]
+    },
+    "half_trad_half_resid_relu": {
+      "blocks_arrangement": [
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,T,R,N",
+        "2,T,R,N",
+        "2,R,R,N",
+        "2,R,R,N",
+        "2,T,R,N",
+        "2,T,R,N"
+      ]
+    }
+  }
+}

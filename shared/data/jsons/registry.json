@@ -1,0 +1,3745 @@
+{
+  "0bf2bab387": {
+    "svg_file": "0bf2bab387/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "1": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "2": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "3": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "4": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "5": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "6": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "7": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "8": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ],
+        "9": [
+          "2",
+          "T",
+          "G",
+          "N"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 185610
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "0bf2bab387/run_run_001_grad.csv",
+          "dead_history_file": "0bf2bab387/run_run_001_dead_history.csv",
+          "loss_history_file": "0bf2bab387/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "0bf2bab387/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-04T08:27:43.855775",
+          "last_run_at": "2026-12-05T13:16:00.614526",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 2.3032465225219725,
+          "final_train_accuracy": 0.099,
+          "final_lr": 0.01,
+          "val_loss": 2.303406247329712,
+          "val_accuracy": 0.099,
+          "best_epoch": 1,
+          "best_val_loss": 2.3033464584350587,
+          "best_val_accuracy": 0.099,
+          "generalization_gap": 0.0,
+          "wall_time_sec": 35.89900954201585,
+          "sec_per_epoch": 7.179801908403169,
+          "device": "mps",
+          "params_total": 185610,
+          "grad_norm_global_mean": 8.46633067699152,
+          "grad_norm_global_max": 61.80120669146735,
+          "dead_zero_fraction_mean": 0.4538690476190476,
+          "computed_at": "2026-12-05T13:16:00"
+        }
+      }
+    ]
+  },
+  "1031924cb0": {
+    "svg_file": "1031924cb0/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "5": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "7": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "8": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "9": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "1031924cb0/run_run_001_grad.csv",
+          "dead_history_file": "1031924cb0/run_run_001_dead_history.csv",
+          "loss_history_file": "1031924cb0/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "1031924cb0/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T18:33:45.587486",
+          "last_run_at": "2026-12-06T18:34:32.399749",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.599859129333496,
+          "final_train_accuracy": 0.7716,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5868373649597168,
+          "val_accuracy": 0.7788,
+          "best_epoch": 5,
+          "best_val_loss": 0.5868373649597168,
+          "best_val_accuracy": 0.7788,
+          "generalization_gap": -0.007200000000000095,
+          "wall_time_sec": 46.65077729098266,
+          "sec_per_epoch": 9.330155458196533,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.21931468463711093,
+          "grad_norm_global_max": 0.7893314331392699,
+          "dead_zero_fraction_mean": 0.003869047619047619,
+          "computed_at": "2026-12-06T18:34:32"
+        }
+      },
+      {
+        "id": "run_002",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2027,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "1031924cb0/run_run_002_grad.csv",
+          "dead_history_file": "1031924cb0/run_run_002_dead_history.csv",
+          "loss_history_file": "1031924cb0/run_run_002_loss_history.csv",
+          "learning_rate_history_file": "1031924cb0/run_run_002_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T18:53:19.273168",
+          "last_run_at": "2026-12-06T18:54:02.834484",
+          "run_index": "run_002"
+        },
+        "metrics": {
+          "final_train_loss": 0.6596877611160278,
+          "final_train_accuracy": 0.754,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.7070344897270202,
+          "val_accuracy": 0.723,
+          "best_epoch": 5,
+          "best_val_loss": 0.7070344897270202,
+          "best_val_accuracy": 0.723,
+          "generalization_gap": 0.031000000000000028,
+          "wall_time_sec": 43.42583308299072,
+          "sec_per_epoch": 8.685166616598144,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.18497658593960742,
+          "grad_norm_global_max": 0.5605330120159101,
+          "dead_zero_fraction_mean": 0.001488095238095238,
+          "computed_at": "2026-12-06T18:54:02"
+        }
+      }
+    ]
+  },
+  "18b2f58436": {
+    "svg_file": "18b2f58436/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "1": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "2": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "3": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "4": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "5": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "6": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "7": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "8": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ],
+        "9": [
+          "2",
+          "R",
+          "R",
+          "N"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 185610
+    },
+    "runs": [
+      {
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "id": "run_001",
+        "results": {
+          "gradient_history_file": "18b2f58436/run_001_grad.csv",
+          "dead_history_file": "18b2f58436/run_001_dead_history.csv",
+          "loss_history_file": "18b2f58436/run_001_loss_history.csv",
+          "learning_rate_history_file": "18b2f58436/run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-03T17:06:33.166714",
+          "last_run_at": "2026-12-05T13:14:44.936802",
+          "run_index": 1
+        },
+        "metrics": {
+          "final_train_loss": 0.9284957732200623,
+          "final_train_accuracy": 0.664,
+          "final_lr": 0.01,
+          "val_loss": 1.2308252239227295,
+          "val_accuracy": 0.541,
+          "best_epoch": 4,
+          "best_val_loss": 0.972861441040039,
+          "best_val_accuracy": 0.6278,
+          "generalization_gap": 0.123,
+          "wall_time_sec": 41.51678562499001,
+          "sec_per_epoch": 8.303357124998001,
+          "device": "mps",
+          "params_total": 185610,
+          "grad_norm_global_mean": 0.9517024121850274,
+          "grad_norm_global_max": 8.147854418591066,
+          "dead_zero_fraction_mean": 0.8497023809523812,
+          "computed_at": "2026-12-05T13:14:44"
+        }
+      }
+    ]
+  },
+  "201b6cc3ca": {
+    "svg_file": "201b6cc3ca/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "R",
+          "R",
+          "B"
+        ],
+        "5": [
+          "2",
+          "R",
+          "R",
+          "B"
+        ],
+        "6": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "7": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "8": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "9": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "201b6cc3ca/run_run_001_grad.csv",
+          "dead_history_file": "201b6cc3ca/run_run_001_dead_history.csv",
+          "loss_history_file": "201b6cc3ca/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "201b6cc3ca/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T20:32:54.125903",
+          "last_run_at": "2026-12-06T20:33:38.902531",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.5314835823059082,
+          "final_train_accuracy": 0.7978,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5912699918746949,
+          "val_accuracy": 0.7926,
+          "best_epoch": 5,
+          "best_val_loss": 0.5912699918746949,
+          "best_val_accuracy": 0.7926,
+          "generalization_gap": 0.005199999999999982,
+          "wall_time_sec": 44.70120804200997,
+          "sec_per_epoch": 8.940241608401994,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.21018582526414767,
+          "grad_norm_global_max": 1.806884401961218,
+          "dead_zero_fraction_mean": 0.003869047619047619,
+          "computed_at": "2026-12-06T20:33:38"
+        }
+      }
+    ]
+  },
+  "2217acc806": {
+    "svg_file": "2217acc806/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "1": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "2": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "3": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "4": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "5": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "6": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "7": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "8": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ],
+        "9": [
+          "2",
+          "R",
+          "S",
+          "L"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "2217acc806/run_run_001_grad.csv",
+          "dead_history_file": "2217acc806/run_run_001_dead_history.csv",
+          "loss_history_file": "2217acc806/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "2217acc806/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T15:50:06.554665",
+          "last_run_at": "2026-12-06T15:59:23.659190",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 1.0128190279960632,
+          "final_train_accuracy": 0.6232,
+          "final_lr": 0.01,
+          "val_loss": 1.1178179410934448,
+          "val_accuracy": 0.5756,
+          "best_epoch": 4,
+          "best_val_loss": 1.1169349010467529,
+          "best_val_accuracy": 0.5624,
+          "generalization_gap": 0.047599999999999976,
+          "wall_time_sec": 42.266456040990306,
+          "sec_per_epoch": 8.453291208198062,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.089036503843747,
+          "grad_norm_global_max": 0.5042750445913665,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T15:59:23"
+        }
+      }
+    ]
+  },
+  "2b703939e3": {
+    "svg_file": "2b703939e3/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "5",
+          "R",
+          "R",
+          "B"
+        ],
+        "1": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "2": [
+          "5",
+          "R",
+          "G",
+          "B"
+        ],
+        "3": [
+          "5",
+          "R",
+          "S",
+          "B"
+        ],
+        "4": [
+          "5",
+          "R",
+          "R",
+          "B"
+        ],
+        "5": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "6": [
+          "5",
+          "R",
+          "G",
+          "B"
+        ],
+        "7": [
+          "5",
+          "R",
+          "S",
+          "B"
+        ],
+        "8": [
+          "5",
+          "R",
+          "R",
+          "B"
+        ],
+        "9": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 51,
+      "n_params": 466250
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "2b703939e3/run_run_001_grad.csv",
+          "dead_history_file": "2b703939e3/run_run_001_dead_history.csv",
+          "loss_history_file": "2b703939e3/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "2b703939e3/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T22:09:00.362897",
+          "last_run_at": "2026-12-06T22:10:45.691120",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.5258510281562805,
+          "final_train_accuracy": 0.8038,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5935425816059112,
+          "val_accuracy": 0.7802,
+          "best_epoch": 5,
+          "best_val_loss": 0.5935425816059112,
+          "best_val_accuracy": 0.7802,
+          "generalization_gap": 0.023599999999999954,
+          "wall_time_sec": 105.19318958299118,
+          "sec_per_epoch": 21.038637916598237,
+          "device": "mps",
+          "params_total": 466250,
+          "grad_norm_global_mean": 0.13347623408436876,
+          "grad_norm_global_max": 1.8847889741764794,
+          "dead_zero_fraction_mean": 0.0015931372549019608,
+          "computed_at": "2026-12-06T22:10:45"
+        }
+      }
+    ]
+  },
+  "2f608de197": {
+    "svg_file": "2f608de197/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "1": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "2": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "3": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "4": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "5": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "6": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "7": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "8": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ],
+        "9": [
+          "2",
+          "R",
+          "G",
+          "N"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 185610
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "2f608de197/run_run_001_grad.csv",
+          "dead_history_file": "2f608de197/run_run_001_dead_history.csv",
+          "loss_history_file": "2f608de197/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "2f608de197/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-04T08:32:21.094100",
+          "last_run_at": "2026-12-05T13:18:01.334637",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 1.461870766067505,
+          "final_train_accuracy": 0.4844,
+          "final_lr": 0.01,
+          "val_loss": 1.5898938961029052,
+          "val_accuracy": 0.3924,
+          "best_epoch": 5,
+          "best_val_loss": 1.5898938961029052,
+          "best_val_accuracy": 0.3924,
+          "generalization_gap": 0.09199999999999997,
+          "wall_time_sec": 37.471100291993935,
+          "sec_per_epoch": 7.494220058398787,
+          "device": "mps",
+          "params_total": 185610,
+          "grad_norm_global_mean": 1.6414707515599087,
+          "grad_norm_global_max": 9.165918066013086,
+          "dead_zero_fraction_mean": 0.004464285714285714,
+          "computed_at": "2026-12-05T13:18:01"
+        }
+      }
+    ]
+  },
+  "2f6c08aebb": {
+    "svg_file": "2f6c08aebb/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "R",
+          "B"
+        ],
+        "1": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "T",
+          "G",
+          "B"
+        ],
+        "3": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "4": [
+          "2",
+          "T",
+          "R",
+          "B"
+        ],
+        "5": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "T",
+          "G",
+          "B"
+        ],
+        "7": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "8": [
+          "2",
+          "T",
+          "R",
+          "B"
+        ],
+        "9": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "2f6c08aebb/run_run_001_grad.csv",
+          "dead_history_file": "2f6c08aebb/run_run_001_dead_history.csv",
+          "loss_history_file": "2f6c08aebb/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "2f6c08aebb/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T20:32:08.610081",
+          "last_run_at": "2026-12-06T20:32:51.585491",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.6276299015045166,
+          "final_train_accuracy": 0.7666,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5926842617034912,
+          "val_accuracy": 0.7844,
+          "best_epoch": 5,
+          "best_val_loss": 0.5926842617034912,
+          "best_val_accuracy": 0.7844,
+          "generalization_gap": -0.017800000000000038,
+          "wall_time_sec": 42.900792166998144,
+          "sec_per_epoch": 8.580158433399628,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.20418269057489252,
+          "grad_norm_global_max": 0.7317366732072227,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T20:32:51"
+        }
+      }
+    ]
+  },
+  "386740aa9d": {
+    "svg_file": "386740aa9d/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "5": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "7": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "8": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "9": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "386740aa9d/run_run_001_grad.csv",
+          "dead_history_file": "386740aa9d/run_run_001_dead_history.csv",
+          "loss_history_file": "386740aa9d/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "386740aa9d/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T19:40:42.813388",
+          "last_run_at": "2026-12-06T19:41:27.162443",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.5335209329605103,
+          "final_train_accuracy": 0.8008,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5386909702301025,
+          "val_accuracy": 0.7944,
+          "best_epoch": 5,
+          "best_val_loss": 0.5386909702301025,
+          "best_val_accuracy": 0.7944,
+          "generalization_gap": 0.006399999999999961,
+          "wall_time_sec": 44.23035900000832,
+          "sec_per_epoch": 8.846071800001663,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.22227019749597532,
+          "grad_norm_global_max": 1.307329908201966,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T19:41:27"
+        }
+      }
+    ]
+  },
+  "3e827abac6": {
+    "svg_file": "3e827abac6/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "1": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "2": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "3": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "4": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "5": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "6": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "7": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "8": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "9": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "3e827abac6/run_run_001_grad.csv",
+          "dead_history_file": "3e827abac6/run_run_001_dead_history.csv",
+          "loss_history_file": "3e827abac6/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "3e827abac6/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T15:50:50.846274",
+          "last_run_at": "2026-12-06T16:00:08.986627",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.7594604729652404,
+          "final_train_accuracy": 0.6956,
+          "final_lr": 0.01,
+          "val_loss": 1.329436155128479,
+          "val_accuracy": 0.5214,
+          "best_epoch": 4,
+          "best_val_loss": 0.92354757604599,
+          "best_val_accuracy": 0.5728,
+          "generalization_gap": 0.17420000000000002,
+          "wall_time_sec": 43.09773779200623,
+          "sec_per_epoch": 8.619547558401246,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.06200526684001672,
+          "grad_norm_global_max": 0.29712434603443627,
+          "dead_zero_fraction_mean": 0.004464285714285714,
+          "computed_at": "2026-12-06T16:00:08"
+        }
+      }
+    ]
+  },
+  "3f16f6cea2": {
+    "svg_file": "3f16f6cea2/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "5": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "7": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "8": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "9": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "3f16f6cea2/run_run_001_grad.csv",
+          "dead_history_file": "3f16f6cea2/run_run_001_dead_history.csv",
+          "loss_history_file": "3f16f6cea2/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "3f16f6cea2/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T15:51:37.445415",
+          "last_run_at": "2026-12-06T16:00:52.275734",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.6947824882507324,
+          "final_train_accuracy": 0.7438,
+          "final_lr": 0.01,
+          "val_loss": 0.7946584524154663,
+          "val_accuracy": 0.7094,
+          "best_epoch": 5,
+          "best_val_loss": 0.7946584524154663,
+          "best_val_accuracy": 0.7094,
+          "generalization_gap": 0.034399999999999986,
+          "wall_time_sec": 41.134704666998005,
+          "sec_per_epoch": 8.2269409333996,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.0739576441850547,
+          "grad_norm_global_max": 0.28355611757009846,
+          "dead_zero_fraction_mean": 0.0035714285714285713,
+          "computed_at": "2026-12-06T16:00:52"
+        }
+      },
+      {
+        "id": "run_002",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2027,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "step_size": 5,
+            "gamma": 0.1
+          }
+        },
+        "results": {
+          "gradient_history_file": "3f16f6cea2/run_run_002_grad.csv",
+          "dead_history_file": "3f16f6cea2/run_run_002_dead_history.csv",
+          "loss_history_file": "3f16f6cea2/run_run_002_loss_history.csv",
+          "learning_rate_history_file": "3f16f6cea2/run_run_002_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T18:57:01.545292",
+          "last_run_at": "2026-12-06T18:57:45.580024",
+          "run_index": "run_002"
+        },
+        "metrics": {
+          "final_train_loss": 0.8323022274971008,
+          "final_train_accuracy": 0.6678,
+          "final_lr": 0.01,
+          "val_loss": 1.4057780286788941,
+          "val_accuracy": 0.5226,
+          "best_epoch": 5,
+          "best_val_loss": 1.4057780286788941,
+          "best_val_accuracy": 0.5226,
+          "generalization_gap": 0.1452,
+          "wall_time_sec": 43.92231024999637,
+          "sec_per_epoch": 8.784462049999274,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.05774143339932468,
+          "grad_norm_global_max": 0.3198115661551681,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T18:57:45"
+        }
+      }
+    ]
+  },
+  "7967e236f5": {
+    "svg_file": "7967e236f5/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "1": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "2": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "3": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "4": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "5": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "6": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "7": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "8": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ],
+        "9": [
+          "2",
+          "T",
+          "S",
+          "L"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "7967e236f5/run_run_001_grad.csv",
+          "dead_history_file": "7967e236f5/run_run_001_dead_history.csv",
+          "loss_history_file": "7967e236f5/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "7967e236f5/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T15:53:05.312303",
+          "last_run_at": "2026-12-06T16:02:08.840475",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 2.3041689743041993,
+          "final_train_accuracy": 0.0974,
+          "final_lr": 0.01,
+          "val_loss": 2.303387665557861,
+          "val_accuracy": 0.099,
+          "best_epoch": 5,
+          "best_val_loss": 2.303387665557861,
+          "best_val_accuracy": 0.099,
+          "generalization_gap": -0.0016000000000000042,
+          "wall_time_sec": 36.45822083298117,
+          "sec_per_epoch": 7.2916441665962335,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.005165493210922658,
+          "grad_norm_global_max": 0.10582215126745309,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T16:02:08"
+        }
+      }
+    ]
+  },
+  "7b68a7667b": {
+    "svg_file": "7b68a7667b/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "1": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "2": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "3": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "4": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "5": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "6": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "7": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "8": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ],
+        "9": [
+          "2",
+          "T",
+          "L",
+          "N"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 185610
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "7b68a7667b/run_run_001_grad.csv",
+          "dead_history_file": "7b68a7667b/run_run_001_dead_history.csv",
+          "loss_history_file": "7b68a7667b/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "7b68a7667b/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-04T04:49:27.324912",
+          "last_run_at": "2026-12-05T13:15:22.013216",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 2.302308925247192,
+          "final_train_accuracy": 0.1032,
+          "final_lr": 0.01,
+          "val_loss": 2.3035545135498046,
+          "val_accuracy": 0.099,
+          "best_epoch": 3,
+          "best_val_loss": 2.3031545204162596,
+          "best_val_accuracy": 0.1028,
+          "generalization_gap": 0.004199999999999995,
+          "wall_time_sec": 34.24997516599251,
+          "sec_per_epoch": 6.849995033198502,
+          "device": "mps",
+          "params_total": 185610,
+          "grad_norm_global_mean": 4.357091495888309,
+          "grad_norm_global_max": 59.53735449607659,
+          "dead_zero_fraction_mean": 0.005952380952380952,
+          "computed_at": "2026-12-05T13:15:22"
+        }
+      }
+    ]
+  },
+  "7c08f3772c": {
+    "svg_file": "7c08f3772c/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "1": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "2": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "3": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "4": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "5": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "6": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "7": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "8": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ],
+        "9": [
+          "2",
+          "T",
+          "R",
+          "N"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 185610
+    },
+    "runs": [
+      {
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "7c08f3772c/run_001_grad.csv",
+          "dead_history_file": "7c08f3772c/run_001_dead_history.csv",
+          "loss_history_file": "7c08f3772c/run_001_loss_history.csv",
+          "learning_rate_history_file": "7c08f3772c/run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-03T17:39:06.801590",
+          "last_run_at": "2026-12-05T13:13:59.563741",
+          "run_index": 1
+        },
+        "metrics": {
+          "final_train_loss": 2.302713849258423,
+          "final_train_accuracy": 0.1028,
+          "final_lr": 0.01,
+          "val_loss": 2.3036008182525634,
+          "val_accuracy": 0.099,
+          "best_epoch": 2,
+          "best_val_loss": 2.3033764457702635,
+          "best_val_accuracy": 0.1028,
+          "generalization_gap": 0.003799999999999998,
+          "wall_time_sec": 36.6479765829863,
+          "sec_per_epoch": 7.329595316597261,
+          "device": "mps",
+          "params_total": 185610,
+          "grad_norm_global_mean": 0.0002042119942326763,
+          "grad_norm_global_max": 0.011893204250568157,
+          "dead_zero_fraction_mean": 0.7288690476190476,
+          "computed_at": "2026-12-05T13:13:59"
+        }
+      }
+    ]
+  },
+  "834a4f2b23": {
+    "svg_file": "834a4f2b23/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "5": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "7": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "8": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "9": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "834a4f2b23/run_run_001_grad.csv",
+          "dead_history_file": "834a4f2b23/run_run_001_dead_history.csv",
+          "loss_history_file": "834a4f2b23/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "834a4f2b23/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T15:48:37.492236",
+          "last_run_at": "2026-12-06T15:57:52.470925",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.6202526016235351,
+          "final_train_accuracy": 0.7692,
+          "final_lr": 0.01,
+          "val_loss": 0.7549692842483521,
+          "val_accuracy": 0.735,
+          "best_epoch": 5,
+          "best_val_loss": 0.7549692842483521,
+          "best_val_accuracy": 0.735,
+          "generalization_gap": 0.03420000000000001,
+          "wall_time_sec": 44.215883249999024,
+          "sec_per_epoch": 8.843176649999805,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.0792036027902981,
+          "grad_norm_global_max": 0.5139165631955183,
+          "dead_zero_fraction_mean": 0.004464285714285714,
+          "computed_at": "2026-12-06T15:57:52"
+        }
+      }
+    ]
+  },
+  "83921974c0": {
+    "svg_file": "83921974c0/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "5": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "7": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "8": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "9": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "83921974c0/run_run_001_grad.csv",
+          "dead_history_file": "83921974c0/run_run_001_dead_history.csv",
+          "loss_history_file": "83921974c0/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "83921974c0/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T18:34:35.059259",
+          "last_run_at": "2026-12-06T18:35:20.341918",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.5213051782608032,
+          "final_train_accuracy": 0.8064,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.49407028799057007,
+          "val_accuracy": 0.8204,
+          "best_epoch": 5,
+          "best_val_loss": 0.49407028799057007,
+          "best_val_accuracy": 0.8204,
+          "generalization_gap": -0.014000000000000012,
+          "wall_time_sec": 45.206764416972874,
+          "sec_per_epoch": 9.041352883394575,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.21722096756331943,
+          "grad_norm_global_max": 2.0103900885280175,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T18:35:20"
+        }
+      },
+      {
+        "id": "run_002",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2027,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "83921974c0/run_run_002_grad.csv",
+          "dead_history_file": "83921974c0/run_run_002_dead_history.csv",
+          "loss_history_file": "83921974c0/run_run_002_loss_history.csv",
+          "learning_rate_history_file": "83921974c0/run_run_002_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T18:54:05.517916",
+          "last_run_at": "2026-12-06T18:54:50.062686",
+          "run_index": "run_002"
+        },
+        "metrics": {
+          "final_train_loss": 0.5180748207092285,
+          "final_train_accuracy": 0.8096,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5937148947715759,
+          "val_accuracy": 0.7826,
+          "best_epoch": 5,
+          "best_val_loss": 0.5937148947715759,
+          "best_val_accuracy": 0.7826,
+          "generalization_gap": 0.027000000000000024,
+          "wall_time_sec": 44.47564891699585,
+          "sec_per_epoch": 8.89512978339917,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.2017057327914033,
+          "grad_norm_global_max": 1.54338205992421,
+          "dead_zero_fraction_mean": 0.001488095238095238,
+          "computed_at": "2026-12-06T18:54:50"
+        }
+      }
+    ]
+  },
+  "92a18be2f4": {
+    "svg_file": "92a18be2f4/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "1": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "2": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "3": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "4": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "5": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "6": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "7": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "8": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ],
+        "9": [
+          "2",
+          "T",
+          "S",
+          "N"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 185610
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "92a18be2f4/run_run_001_grad.csv",
+          "dead_history_file": "92a18be2f4/run_run_001_dead_history.csv",
+          "loss_history_file": "92a18be2f4/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "92a18be2f4/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-04T08:29:25.158282",
+          "last_run_at": "2026-12-05T13:16:40.906495",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 2.3027986515045167,
+          "final_train_accuracy": 0.0996,
+          "final_lr": 0.01,
+          "val_loss": 2.303510305786133,
+          "val_accuracy": 0.099,
+          "best_epoch": 1,
+          "best_val_loss": 2.303168939590454,
+          "best_val_accuracy": 0.0976,
+          "generalization_gap": 0.0005999999999999894,
+          "wall_time_sec": 37.56769841699861,
+          "sec_per_epoch": 7.513539683399722,
+          "device": "mps",
+          "params_total": 185610,
+          "grad_norm_global_mean": 5.147627814269155,
+          "grad_norm_global_max": 64.62996691627842,
+          "dead_zero_fraction_mean": 0.30505952380952384,
+          "computed_at": "2026-12-05T13:16:40"
+        }
+      }
+    ]
+  },
+  "93fa356266": {
+    "svg_file": "93fa356266/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "1": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "2": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "3": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "4": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "5": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "6": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "7": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "8": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ],
+        "9": [
+          "2",
+          "T",
+          "L",
+          "L"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "93fa356266/run_run_001_grad.csv",
+          "dead_history_file": "93fa356266/run_run_001_dead_history.csv",
+          "loss_history_file": "93fa356266/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "93fa356266/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T15:52:21.480576",
+          "last_run_at": "2026-12-06T16:01:30.086018",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 2.3042498195648196,
+          "final_train_accuracy": 0.0982,
+          "final_lr": 0.01,
+          "val_loss": 2.3031201454162598,
+          "val_accuracy": 0.099,
+          "best_epoch": 5,
+          "best_val_loss": 2.3031201454162598,
+          "best_val_accuracy": 0.099,
+          "generalization_gap": -0.000800000000000009,
+          "wall_time_sec": 35.56533058302011,
+          "sec_per_epoch": 7.113066116604022,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.0038571148964763285,
+          "grad_norm_global_max": 0.10777167497273488,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T16:01:30"
+        }
+      }
+    ]
+  },
+  "942d4afce4": {
+    "svg_file": "942d4afce4/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "1": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "2": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "3": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "4": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "5": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "6": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "7": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "8": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ],
+        "9": [
+          "2",
+          "R",
+          "L",
+          "L"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "942d4afce4/run_run_001_grad.csv",
+          "dead_history_file": "942d4afce4/run_run_001_dead_history.csv",
+          "loss_history_file": "942d4afce4/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "942d4afce4/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T15:49:22.173330",
+          "last_run_at": "2026-12-06T15:58:38.894556",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 1.0161740629196168,
+          "final_train_accuracy": 0.6122,
+          "final_lr": 0.01,
+          "val_loss": 0.9972529428482055,
+          "val_accuracy": 0.6076,
+          "best_epoch": 5,
+          "best_val_loss": 0.9972529428482055,
+          "best_val_accuracy": 0.6076,
+          "generalization_gap": 0.0045999999999999375,
+          "wall_time_sec": 43.914083916984964,
+          "sec_per_epoch": 8.782816783396992,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.08691372888890345,
+          "grad_norm_global_max": 0.4192184303191644,
+          "dead_zero_fraction_mean": 0.003869047619047619,
+          "computed_at": "2026-12-06T15:58:38"
+        }
+      }
+    ]
+  },
+  "a4e08362f6": {
+    "svg_file": "a4e08362f6/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "5": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "7": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "8": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "9": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "sgd"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          },
+          "optimizer_config": {
+            "momentum": 0.9
+          }
+        },
+        "results": {
+          "gradient_history_file": "a4e08362f6/run_run_001_grad.csv",
+          "dead_history_file": "a4e08362f6/run_run_001_dead_history.csv",
+          "loss_history_file": "a4e08362f6/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "a4e08362f6/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-07T10:18:51.246114",
+          "last_run_at": "2026-12-07T10:19:38.022540",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.5305271980285644,
+          "final_train_accuracy": 0.806,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5034265497207642,
+          "val_accuracy": 0.817,
+          "best_epoch": 5,
+          "best_val_loss": 0.5034265497207642,
+          "best_val_accuracy": 0.817,
+          "generalization_gap": -0.010999999999999899,
+          "wall_time_sec": 46.642944667022675,
+          "sec_per_epoch": 9.328588933404536,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.5595011818428727,
+          "grad_norm_global_max": 1.6960031661806227,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-07T10:19:38"
+        }
+      },
+      {
+        "id": "run_002",
+        "config": {
+          "dataset": "CIFAR-10",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          },
+          "optimizer_config": {
+            "momentum": 0.9
+          }
+        },
+        "results": {
+          "gradient_history_file": "a4e08362f6/run_run_002_grad.csv",
+          "dead_history_file": "a4e08362f6/run_run_002_dead_history.csv",
+          "loss_history_file": "a4e08362f6/run_run_002_loss_history.csv",
+          "learning_rate_history_file": "a4e08362f6/run_run_002_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-07T10:42:57.359436",
+          "last_run_at": "2026-12-07T10:43:53.909958",
+          "run_index": "run_002"
+        },
+        "metrics": {
+          "final_train_loss": 1.3868166213989257,
+          "final_train_accuracy": 0.4852,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 1.381741251564026,
+          "val_accuracy": 0.4812,
+          "best_epoch": 5,
+          "best_val_loss": 1.381741251564026,
+          "best_val_accuracy": 0.4812,
+          "generalization_gap": 0.0040000000000000036,
+          "wall_time_sec": 54.970047375012655,
+          "sec_per_epoch": 10.994009475002532,
+          "device": "mps",
+          "params_total": 187466,
+          "grad_norm_global_mean": 0.5784450624346948,
+          "grad_norm_global_max": 1.7880321009249627,
+          "dead_zero_fraction_mean": 0.0,
+          "computed_at": "2026-12-07T10:43:53"
+        }
+      }
+    ]
+  },
+  "a7dad1d7be": {
+    "svg_file": "a7dad1d7be/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "T",
+          "R",
+          "B"
+        ],
+        "5": [
+          "2",
+          "T",
+          "R",
+          "B"
+        ],
+        "6": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "7": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "8": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ],
+        "9": [
+          "2",
+          "T",
+          "S",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "a7dad1d7be/run_run_001_grad.csv",
+          "dead_history_file": "a7dad1d7be/run_run_001_dead_history.csv",
+          "loss_history_file": "a7dad1d7be/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "a7dad1d7be/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T20:31:21.555952",
+          "last_run_at": "2026-12-06T20:32:06.084494",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.6632472467422486,
+          "final_train_accuracy": 0.7518,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.6748230003356933,
+          "val_accuracy": 0.7488,
+          "best_epoch": 5,
+          "best_val_loss": 0.6748230003356933,
+          "best_val_accuracy": 0.7488,
+          "generalization_gap": 0.0030000000000000027,
+          "wall_time_sec": 44.40079162499751,
+          "sec_per_epoch": 8.880158324999503,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.20649840343965867,
+          "grad_norm_global_max": 0.6797647713860379,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T20:32:06"
+        }
+      }
+    ]
+  },
+  "a95f267fda": {
+    "svg_file": "a95f267fda/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "1": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "2": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "3": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "4": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "5": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "6": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "7": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "8": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "9": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "a95f267fda/run_run_001_grad.csv",
+          "dead_history_file": "a95f267fda/run_run_001_dead_history.csv",
+          "loss_history_file": "a95f267fda/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "a95f267fda/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T15:47:48.968882",
+          "last_run_at": "2026-12-06T15:57:05.416591",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.6266511306762695,
+          "final_train_accuracy": 0.7716,
+          "final_lr": 0.01,
+          "val_loss": 1.454687480545044,
+          "val_accuracy": 0.4714,
+          "best_epoch": 2,
+          "best_val_loss": 0.9054328792572022,
+          "best_val_accuracy": 0.6834,
+          "generalization_gap": 0.30019999999999997,
+          "wall_time_sec": 44.862221749994205,
+          "sec_per_epoch": 8.972444349998842,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.0735821746403128,
+          "grad_norm_global_max": 0.5456144119365306,
+          "dead_zero_fraction_mean": 0.004464285714285714,
+          "computed_at": "2026-12-06T15:57:05"
+        }
+      }
+    ]
+  },
+  "ad3ec05fee": {
+    "svg_file": "ad3ec05fee/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "5": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "7": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "8": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "9": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "sgd"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          },
+          "optimizer_config": {
+            "momentum": 0.9
+          }
+        },
+        "results": {
+          "gradient_history_file": "ad3ec05fee/run_run_001_grad.csv",
+          "dead_history_file": "ad3ec05fee/run_run_001_dead_history.csv",
+          "loss_history_file": "ad3ec05fee/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "ad3ec05fee/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-07T10:19:45.480187",
+          "last_run_at": "2026-12-07T10:20:33.582307",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.6010095506668091,
+          "final_train_accuracy": 0.7888,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5622045749664306,
+          "val_accuracy": 0.798,
+          "best_epoch": 5,
+          "best_val_loss": 0.5622045749664306,
+          "best_val_accuracy": 0.798,
+          "generalization_gap": -0.009200000000000097,
+          "wall_time_sec": 48.00512741698185,
+          "sec_per_epoch": 9.60102548339637,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.5601827291299091,
+          "grad_norm_global_max": 1.3440640055680577,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-07T10:20:33"
+        }
+      },
+      {
+        "id": "run_002",
+        "config": {
+          "dataset": "CIFAR-10",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          },
+          "optimizer_config": {
+            "momentum": 0.9
+          }
+        },
+        "results": {
+          "gradient_history_file": "ad3ec05fee/run_run_002_grad.csv",
+          "dead_history_file": "ad3ec05fee/run_run_002_dead_history.csv",
+          "loss_history_file": "ad3ec05fee/run_run_002_loss_history.csv",
+          "learning_rate_history_file": "ad3ec05fee/run_run_002_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-07T10:38:16.041422",
+          "last_run_at": "2026-12-07T10:39:16.060192",
+          "run_index": "run_002"
+        },
+        "metrics": {
+          "final_train_loss": 1.6629417978286742,
+          "final_train_accuracy": 0.3494,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 1.6625834251403808,
+          "val_accuracy": 0.35,
+          "best_epoch": 5,
+          "best_val_loss": 1.6625834251403808,
+          "best_val_accuracy": 0.35,
+          "generalization_gap": -0.0005999999999999894,
+          "wall_time_sec": 58.43047270795796,
+          "sec_per_epoch": 11.686094541591592,
+          "device": "mps",
+          "params_total": 187466,
+          "grad_norm_global_mean": 0.44298238110711174,
+          "grad_norm_global_max": 1.4789483305774158,
+          "dead_zero_fraction_mean": 0.0,
+          "computed_at": "2026-12-07T10:39:16"
+        }
+      }
+    ]
+  },
+  "aeb52b7498": {
+    "svg_file": "aeb52b7498/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "1": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "2": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "3": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "4": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "5": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "6": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "7": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "8": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ],
+        "9": [
+          "2",
+          "R",
+          "L",
+          "N"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 185610
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "aeb52b7498/run_run_001_grad.csv",
+          "dead_history_file": "aeb52b7498/run_run_001_dead_history.csv",
+          "loss_history_file": "aeb52b7498/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "aeb52b7498/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-04T21:28:38.164811",
+          "last_run_at": "2026-12-05T13:17:20.928268",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 1642494808.0192,
+          "final_train_accuracy": 0.0916,
+          "final_lr": 0.01,
+          "val_loss": 31436429.1776,
+          "val_accuracy": 0.0954,
+          "best_epoch": 1,
+          "best_val_loss": 2.1536689590454103,
+          "best_val_accuracy": 0.1694,
+          "generalization_gap": -0.003799999999999998,
+          "wall_time_sec": 36.965837083000224,
+          "sec_per_epoch": 7.393167416600045,
+          "device": "mps",
+          "params_total": 185610,
+          "grad_norm_global_mean": 43562391323.198784,
+          "grad_norm_global_max": 1221464071812.5886,
+          "dead_zero_fraction_mean": 0.028869047619047617,
+          "computed_at": "2026-12-05T13:17:20"
+        }
+      }
+    ]
+  },
+  "b8d8bbbefb": {
+    "svg_file": "b8d8bbbefb/architecture.svg",
+    "description": {
+      "scheduler": "step",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "1": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "2": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "3": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "4": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "5": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "6": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "7": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "8": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ],
+        "9": [
+          "2",
+          "R",
+          "S",
+          "N"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 185610
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000
+        },
+        "results": {
+          "gradient_history_file": "b8d8bbbefb/run_run_001_grad.csv",
+          "dead_history_file": "b8d8bbbefb/run_run_001_dead_history.csv",
+          "loss_history_file": "b8d8bbbefb/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "b8d8bbbefb/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-05T13:18:03.915074",
+          "last_run_at": "2026-12-05T13:18:41.691109",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.9159223430633545,
+          "final_train_accuracy": 0.666,
+          "final_lr": 0.01,
+          "val_loss": 0.8980988876342774,
+          "val_accuracy": 0.6798,
+          "best_epoch": 5,
+          "best_val_loss": 0.8980988876342774,
+          "best_val_accuracy": 0.6798,
+          "generalization_gap": -0.013799999999999923,
+          "wall_time_sec": 37.71913866599789,
+          "sec_per_epoch": 7.543827733199578,
+          "device": "mps",
+          "params_total": 185610,
+          "grad_norm_global_mean": 1.7461604541793587,
+          "grad_norm_global_max": 8.853450207346224,
+          "dead_zero_fraction_mean": 0.005952380952380952,
+          "computed_at": "2026-12-05T13:18:41"
+        }
+      }
+    ]
+  },
+  "baca3caa80": {
+    "svg_file": "baca3caa80/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "R",
+          "B"
+        ],
+        "1": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "R",
+          "G",
+          "B"
+        ],
+        "3": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "4": [
+          "2",
+          "R",
+          "R",
+          "B"
+        ],
+        "5": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "R",
+          "G",
+          "B"
+        ],
+        "7": [
+          "2",
+          "R",
+          "S",
+          "B"
+        ],
+        "8": [
+          "2",
+          "R",
+          "R",
+          "B"
+        ],
+        "9": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "baca3caa80/run_run_001_grad.csv",
+          "dead_history_file": "baca3caa80/run_run_001_dead_history.csv",
+          "loss_history_file": "baca3caa80/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "baca3caa80/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T20:33:41.447548",
+          "last_run_at": "2026-12-06T20:34:29.517147",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.5344061944961548,
+          "final_train_accuracy": 0.7984,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.5003939767837524,
+          "val_accuracy": 0.8128,
+          "best_epoch": 5,
+          "best_val_loss": 0.5003939767837524,
+          "best_val_accuracy": 0.8128,
+          "generalization_gap": -0.014399999999999968,
+          "wall_time_sec": 47.992426916986005,
+          "sec_per_epoch": 9.5984853833972,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.21487763148034683,
+          "grad_norm_global_max": 1.8692890745175035,
+          "dead_zero_fraction_mean": 0.003869047619047619,
+          "computed_at": "2026-12-06T20:34:29"
+        }
+      },
+      {
+        "id": "run_002",
+        "config": {
+          "dataset": "CIFAR-10",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "baca3caa80/run_run_002_grad.csv",
+          "dead_history_file": "baca3caa80/run_run_002_dead_history.csv",
+          "loss_history_file": "baca3caa80/run_run_002_loss_history.csv",
+          "learning_rate_history_file": "baca3caa80/run_run_002_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T23:09:02.384348",
+          "last_run_at": "2026-12-06T23:38:05.565051",
+          "run_index": "run_002"
+        },
+        "metrics": {
+          "final_train_loss": 1.4136042232513428,
+          "final_train_accuracy": 0.4768,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 1.4466666048049928,
+          "val_accuracy": 0.4616,
+          "best_epoch": 5,
+          "best_val_loss": 1.4466666048049928,
+          "best_val_accuracy": 0.4616,
+          "generalization_gap": 0.015199999999999991,
+          "wall_time_sec": 53.58214133401634,
+          "sec_per_epoch": 10.716428266803268,
+          "device": "mps",
+          "params_total": 187466,
+          "grad_norm_global_mean": 0.20898839701584587,
+          "grad_norm_global_max": 1.403725409055058,
+          "dead_zero_fraction_mean": 0.0,
+          "computed_at": "2026-12-06T23:38:05"
+        }
+      }
+    ]
+  },
+  "d1a30a6404": {
+    "svg_file": "d1a30a6404/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "1": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "2": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "3": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "4": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "5": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "6": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "7": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ],
+        "8": [
+          "2",
+          "R",
+          "L",
+          "B"
+        ],
+        "9": [
+          "2",
+          "T",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 21,
+      "n_params": 186890
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "d1a30a6404/run_run_001_grad.csv",
+          "dead_history_file": "d1a30a6404/run_run_001_dead_history.csv",
+          "loss_history_file": "d1a30a6404/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "d1a30a6404/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T19:36:56.215420",
+          "last_run_at": "2026-12-06T19:37:41.054643",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.604083680820465,
+          "final_train_accuracy": 0.778,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.6777097438812256,
+          "val_accuracy": 0.7282,
+          "best_epoch": 5,
+          "best_val_loss": 0.6777097438812256,
+          "best_val_accuracy": 0.7282,
+          "generalization_gap": 0.049800000000000066,
+          "wall_time_sec": 44.68211424999754,
+          "sec_per_epoch": 8.936422849999508,
+          "device": "mps",
+          "params_total": 186890,
+          "grad_norm_global_mean": 0.2025853356423958,
+          "grad_norm_global_max": 0.7902224082735521,
+          "dead_zero_fraction_mean": 0.002976190476190476,
+          "computed_at": "2026-12-06T19:37:41"
+        }
+      }
+    ]
+  },
+  "d711116462": {
+    "svg_file": "d711116462/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "5",
+          "T",
+          "R",
+          "B"
+        ],
+        "1": [
+          "5",
+          "T",
+          "L",
+          "B"
+        ],
+        "2": [
+          "5",
+          "T",
+          "G",
+          "B"
+        ],
+        "3": [
+          "5",
+          "T",
+          "S",
+          "B"
+        ],
+        "4": [
+          "5",
+          "T",
+          "R",
+          "B"
+        ],
+        "5": [
+          "5",
+          "T",
+          "L",
+          "B"
+        ],
+        "6": [
+          "5",
+          "T",
+          "G",
+          "B"
+        ],
+        "7": [
+          "5",
+          "T",
+          "S",
+          "B"
+        ],
+        "8": [
+          "5",
+          "T",
+          "R",
+          "B"
+        ],
+        "9": [
+          "5",
+          "T",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 51,
+      "n_params": 466250
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "d711116462/run_run_001_grad.csv",
+          "dead_history_file": "d711116462/run_run_001_dead_history.csv",
+          "loss_history_file": "d711116462/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "d711116462/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T22:18:04.133918",
+          "last_run_at": "2026-12-06T22:19:47.108740",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.9597385938644409,
+          "final_train_accuracy": 0.5998,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 2.2699806604385375,
+          "val_accuracy": 0.2698,
+          "best_epoch": 1,
+          "best_val_loss": 1.5630089391708375,
+          "best_val_accuracy": 0.3912,
+          "generalization_gap": 0.33,
+          "wall_time_sec": 102.80270524998195,
+          "sec_per_epoch": 20.56054104999639,
+          "device": "mps",
+          "params_total": 466250,
+          "grad_norm_global_mean": 0.2656905612599134,
+          "grad_norm_global_max": 4.606862557839744,
+          "dead_zero_fraction_mean": 0.0012254901960784314,
+          "computed_at": "2026-12-06T22:19:47"
+        }
+      }
+    ]
+  },
+  "fb1d8db323": {
+    "svg_file": "fb1d8db323/architecture.svg",
+    "description": {
+      "scheduler": "warmup+cosine",
+      "block_channels": 32,
+      "blocks": {
+        "0": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "1": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "2": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "3": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "4": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "5": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "6": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "7": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "8": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ],
+        "9": [
+          "5",
+          "R",
+          "L",
+          "B"
+        ]
+      },
+      "optimizer": "Adam"
+    },
+    "metrics": {
+      "n_layers": 51,
+      "n_params": 466250
+    },
+    "runs": [
+      {
+        "id": "run_001",
+        "config": {
+          "dataset": "Fashion-MNIST",
+          "seed": 2026,
+          "batch_size": 64,
+          "kernel_size": 3,
+          "learning_rate": 0.01,
+          "n_epochs": 5,
+          "samples": 5000,
+          "scheduler_config": {
+            "warmup_epochs": 2
+          }
+        },
+        "results": {
+          "gradient_history_file": "fb1d8db323/run_run_001_grad.csv",
+          "dead_history_file": "fb1d8db323/run_run_001_dead_history.csv",
+          "loss_history_file": "fb1d8db323/run_run_001_loss_history.csv",
+          "learning_rate_history_file": "fb1d8db323/run_run_001_lr_history.csv"
+        },
+        "meta": {
+          "created_at": "2026-12-06T22:07:11.323372",
+          "last_run_at": "2026-12-06T22:08:57.456708",
+          "run_index": "run_001"
+        },
+        "metrics": {
+          "final_train_loss": 0.5494930351495743,
+          "final_train_accuracy": 0.8006,
+          "final_lr": 0.0025007500000000017,
+          "val_loss": 0.6548204201698303,
+          "val_accuracy": 0.7462,
+          "best_epoch": 4,
+          "best_val_loss": 0.6053762823104858,
+          "best_val_accuracy": 0.765,
+          "generalization_gap": 0.054400000000000004,
+          "wall_time_sec": 105.9297985000012,
+          "sec_per_epoch": 21.18595970000024,
+          "device": "mps",
+          "params_total": 466250,
+          "grad_norm_global_mean": 0.15279115378581817,
+          "grad_norm_global_max": 2.5708633540551875,
+          "dead_zero_fraction_mean": 0.0012254901960784314,
+          "computed_at": "2026-12-06T22:08:57"
+        }
+      }
+    ]
+  }
+}
