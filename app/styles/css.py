@@ -91,6 +91,10 @@ body { background:#fafafa; }
 .side-slot .shiny-html-output { height:100%; display:flex; flex-direction:column; gap:6px; }
 .side-slot .metrics-card { flex:1 1 0; min-height:0; overflow-y:auto; }
 
+/* ---------- run config ---------- */
+.side-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:4px; }
+.side-head .form-group { margin:0; }
+.side-head select { height:28px; padding:2px 24px 2px 8px; font-size:12px; }
 """
 
 

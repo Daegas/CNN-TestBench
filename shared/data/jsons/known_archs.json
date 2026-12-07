@@ -224,7 +224,10 @@
       "used_in": "battle1-round5",
       "commands": {
         "register": "register --blocks '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' '2,T,L,B' --block_channels 32 --optimizer sgd --scheduler 'warmup+cosine'",
-        "train": "train --arch ad3ec05fee --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+        "train": [
+          "train --arch ad3ec05fee --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026",
+          "train --arch ad3ec05fee --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026 --dataset cifar10"
+        ]
       }
     },
     "SWC_full_resid_batch+leaky": {
@@ -232,7 +235,10 @@
       "used_in": "battle1",
       "commands": {
         "register": "register --blocks '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' '2,R,L,B' --block_channels 32 --optimizer sgd --scheduler 'warmup+cosine'",
-        "train": "train --arch a4e08362f6 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026"
+        "train": [
+          "train --arch a4e08362f6 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026",
+          "train --arch a4e08362f6 --seed 2026 --batch_size 64 --lr 0.01 --epochs 5 --samples 5000 --seed 2026 --dataset cifar10"
+        ]
       }
     }
   }

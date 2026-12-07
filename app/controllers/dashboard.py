@@ -9,7 +9,7 @@ from my_conf import DEAD_AS_PERCENT, DEFAULT_N_EPOCHS, DEFAULT_N_LAYERS, MODELS_
 from styles.css import COLOR_DEAD, COLOR_GRAD
 
 from utils.grapher import build_loss_fig, build_steps_fig, build_lr_fig
-from helpers.data_helpers import find_run_by_id, _img_uri, load_known_archs, read_run_data, run_config, find_run, METRICS_ORDER, METRICS_HIDE, fixed_row, fmt_metric, load_db
+from helpers.data_helpers import find_run_by_id, _img_uri, load_known_archs, read_run_data, run_config, find_run, METRICS_ORDER, METRICS_HIDE, fixed_row, fmt_metric, load_db, list_runs
 from views.compare import row_ui, PLOT_H
 from views.dashboard import hyper_block, metrics_block, PLOT_H_GREEN
 # --------------------------------------------------------------------------
@@ -31,8 +31,7 @@ def dashboard_server(input, output, session):
     @reactive.calc
     def cfg() -> dict:
         """Config fija de la arquitectura elegida (sale de su corrida)."""
-        arch = input.arch()
-        return run_config(arch) if arch else {}
+        return selected_run()["config"] if selected_run() else {}
     
     
     @reactive.calc
@@ -83,9 +82,9 @@ def dashboard_server(input, output, session):
     
     def ensure_loaded(force=False) -> bool:
         """
-        Deja en run_data la corrida de la arquitectura elegida.
+        Deja en run_data la corrida (arquitectura + run) elegida.
         force=True: recarga siempre (Play). force=False: reutiliza lo cargado
-        solo si pertenece a la arquitectura actual.
+        solo si coincide con la arquitectura y el run actuales.
         """
         arch = input.arch()
         if not arch:
@@ -93,34 +92,25 @@ def dashboard_server(input, output, session):
             return False
 
         loaded = run_data.get()
-        if not force and loaded is not None and loaded.get("arch") == arch:
+        if (not force and loaded is not None
+                and loaded.get("arch") == arch and loaded.get("run") == rid()):
             return True
 
-        run = find_run(arch)
+        run = selected_run()
         if run is None:
-            # Bloquea la sesion mientras entrena, asi Play no se puede volver a usar.
-            with ui.Progress() as p:
-                p.set(message="Entrenando…", detail="Esto puede tardar.")
-                try:
-                    run = run_training(arch, cfg())
-                except Exception as exc:  # noqa: BLE001
-                    ui.notification_show(f"Error al entrenar: {exc}", type="error", duration=10)
-                    return False
-            if run is None:
-                ui.notification_show(
-                    "No hay una corrida con esta configuración y run_training() aún no está implementada.",
-                    type="warning",
-                    duration=8,
-                )
-                return False
+            ui.notification_show("No hay una corrida con esta configuración.",
+                                type="warning", duration=8)
+            return False
 
         try:
             data = read_run_data(run, E())
         except Exception as exc:  # noqa: BLE001
-            ui.notification_show(f"No se pudieron leer los resultados: {exc}", type="error", duration=10)
+            ui.notification_show(f"No se pudieron leer los resultados: {exc}",
+                                type="error", duration=10)
             return False
 
-        data["arch"] = arch   # a qué arquitectura pertenece lo cargado
+        data["arch"] = arch
+        data["run"] = rid()
         run_data.set(data)
         return True
     
@@ -128,7 +118,10 @@ def dashboard_server(input, output, session):
     @reactive.calc
     def data():
         d = run_data()
-        if d is None or d["E"] != E() or d.get("arch") != input.arch():
+        if d is None:
+            return None
+        if d["E"] != E() or d.get("arch") != input.arch() or d.get("run") != rid():
+            print("DBG", input.arch(), rid(), selected_run() is not None, d.get("arch"), d.get("run"), d["E"], E())
             return None
         return d
 
@@ -156,6 +149,7 @@ def dashboard_server(input, output, session):
     def _reset():
         playing.set(False)
         step.set(0)
+        run_data.set(None)
 
     @reactive.effect
     @reactive.event(input.prev)
@@ -247,8 +241,7 @@ def dashboard_server(input, output, session):
     @reactive.calc
     def metrics() -> dict:
         run_data()  # se refresca también cuando Play carga o entrena una corrida
-        arch = input.arch()
-        run = find_run(arch) if arch else None
+        run = selected_run()
         return (run or {}).get("metrics", {})
 
     @render.ui
@@ -401,3 +394,26 @@ def dashboard_server(input, output, session):
         )
         fig.update_layout(height=PLOT_H_GREEN)
         return fig
+    @reactive.calc
+    def run_ids():
+        return list_runs(input.arch())
+
+    @reactive.calc
+    def rid():
+        ids = run_ids()
+        cur = input.run()
+        return cur if cur in ids else (ids[0] if ids else None)   # evita un run viejo tras cambiar de arch
+
+    @reactive.calc
+    def selected_run():
+        return find_run_by_id(input.arch(), rid()) if rid() else None
+
+    @reactive.effect
+    @reactive.event(input.arch)
+    def _fill_runs():
+        ids = run_ids()
+        ui.update_select("run", choices=ids, selected=ids[0] if ids else None)
+
+    @render.text
+    def side_title():
+        return "Run metrics" if data() is not None else "Hyperparameters"

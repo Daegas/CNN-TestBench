@@ -1,5 +1,5 @@
 import torch.nn as nn
-from blocks.two_layer import ConvBlock
+from code.backyard.models.blocks.two_layer import ConvBlock
 
 class TraditionalCNN(nn.Module):
 

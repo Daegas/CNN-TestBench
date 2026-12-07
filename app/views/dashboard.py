@@ -11,7 +11,6 @@ ARCH_CHOICES = {info["id"]: name for name, info in _known_archs.items()}
 
 def hyper_block():
     return ui.TagList(
-        ui.div("Hyperparameters", class_="card-title"),
         ui.div(
             ui.div(
                 fixed_row("samples"), fixed_row("n_epochs"), fixed_row("seed"),
@@ -30,7 +29,6 @@ def hyper_block():
 
 def metrics_block():
     return ui.TagList(
-        ui.div("Run metrics", class_="card-title"),
         ui.div(ui.output_ui("metrics_ui"), class_="card metrics-card"),
     )
 
@@ -43,6 +41,11 @@ dashboard_ui = ui.div(
             ui.input_selectize("arch", "", choices=ARCH_CHOICES, width="100%"),
             ui.input_action_button("play", "▶▶ Play", class_="btn-primary"),
             ui.div(ui.output_image("arch_img", width="100%", height="auto"), class_="img-box"),
+            ui.div(
+                ui.div(ui.output_text("side_title", inline=True), class_="card-title"),
+                ui.input_select("run", None, choices=[], width="120px"),
+                class_="side-head",
+            ),
             ui.div(ui.output_ui("side_panel"), class_="side-slot"),
             # El server lee input.speed() en Play. Si el input no existe, Play no hace nada.
             # Va oculto con valor 0, que es "todo de golpe".

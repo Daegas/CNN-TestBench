@@ -70,6 +70,16 @@ def find_run(arch: str):
     runs = load_db().get(arch, {}).get("runs", [])
     return runs[0] if runs else None
 
+def list_runs(arch_id):
+    """run_ids disponibles de una arquitectura, en el orden del registry."""
+    runs = load_db().get(arch_id, {}).get("runs", [])
+    ids = []
+    for r in runs:
+        rid = r["meta"].get("run_index")
+        if rid:
+            ids.append(rid)
+    return ids
+
 def run_config(arch: str) -> dict:
     """
     Config fija de la arquitectura `arch` (su id):
@@ -99,7 +109,6 @@ def read_run_data(run: dict, n_epochs: int) -> dict:
     (p. ej. `blocks.0.body.1` vs `blocks.0.body.0`). El loss puede traer `accuracy`.
     """
     res = run["results"]
-    file_example = MODELS_DIR / res["loss_history_file"]
     loss_df = pd.read_csv(MODELS_DIR / res["loss_history_file"])
     dead_df = pd.read_csv(MODELS_DIR / res["dead_history_file"])
     grad_df = pd.read_csv(MODELS_DIR / res["gradient_history_file"])
@@ -281,7 +290,7 @@ def find_run_by_id(arch_id: str, run_id: str):
     Busca run["run_id"] o, si no existe, el run_id dentro de los nombres de archivo de results
     (p. ej. 'run_001_loss_history.csv'). Si tu JSON guarda el id de otra forma, cambia solo esto."""
     for run in load_db().get(arch_id, {}).get("runs", []):
-        if run.get("run_id") == run_id:
+        if run.get("meta").get("run_index") == run_id:
             return run
         if any(run_id in str(p) for p in run.get("results", {}).values()):
             return run
