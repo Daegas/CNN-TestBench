@@ -121,7 +121,7 @@ def dashboard_server(input, output, session):
         if d is None:
             return None
         if d["E"] != E() or d.get("arch") != input.arch() or d.get("run") != rid():
-            print("DBG", input.arch(), rid(), selected_run() is not None, d.get("arch"), d.get("run"), d["E"], E())
+            ("DBG", input.arch(), rid(), selected_run() is not None, d.get("arch"), d.get("run"), d["E"], E())
             return None
         return d
 
